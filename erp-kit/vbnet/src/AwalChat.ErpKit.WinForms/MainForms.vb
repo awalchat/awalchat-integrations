@@ -29,7 +29,7 @@ Namespace AwalChat.ErpKit.WinForms
         End Sub
     End Class
 
-    ''' <summary>API key (awk_...) or workspace HMAC key, from AwalChat: Settings > Integrations > API &amp; webhooks.</summary>
+    ''' <summary>API key (awk_...) or workspace HMAC key, from AwalChat: Settings > Data &amp; developers > API keys.</summary>
     Public Class ConnectionForm
         Inherits Form
 
@@ -55,7 +55,7 @@ Namespace AwalChat.ErpKit.WinForms
             Ui.AddRow(grid, "Client ID", _clientId)
             Ui.AddRow(grid, "HMAC Secret", _secret)
             grid.RowCount += 1
-            grid.Controls.Add(Ui.Label("القيم من أول شات: الإعدادات ← التكاملات ← API والويب هوك. مفتاح API يحتاج صلاحيات" & vbLf &
+            grid.Controls.Add(Ui.Label("القيم من أول شات: الإعدادات ← البيانات والمطورين ← مفاتيح الربط. مفتاح API يحتاج صلاحيات" & vbLf &
                                        "templates:read و messages:send و accounts:read (والفواتير: invoices:send)."), 0, grid.RowCount - 1)
             grid.SetColumnSpan(grid.Controls(grid.Controls.Count - 1), 2)
 

@@ -31,7 +31,7 @@ Every language builds the 15 template types and must produce exactly the `expect
 
 ## Authentication
 
-Both are accepted; get the values in AwalChat › Settings › Integrations › API & webhooks and keep them on your server:
+Both are accepted; get the values in AwalChat › Settings › Data & developers › API keys (New key › Connect my system through the API) and keep them on your server:
 
 - **API key** (recommended): `X-Awal-Api-Key: awk_…` with scopes `templates:read`, `messages:send`, `accounts:read` (method 1) or `invoices:send` (method 2).
 - **Workspace HMAC key**: `X-Client-ID`, `X-Domain`, `X-Timestamp`, `X-Awal-Signature-256` = hex(`HMAC_SHA256("{domain}|{clientId}|{timestamp}", secret)`).

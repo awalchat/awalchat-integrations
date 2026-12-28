@@ -16,7 +16,7 @@ Ask me, then show a short plan and wait for my approval: (1) the ERP's language/
 
 ## 2. AwalChat API (contract)
 - Base URL `https://api.awalchat.com/api/developer`. JSON answers with `status` (true/false).
-- **Authentication — both accepted** (values from AwalChat > Settings > Integrations > API & webhooks; store encrypted, server side only, never logged):
+- **Authentication — both accepted** (values from AwalChat > Settings > Data & developers > API keys (New key > Connect my system through the API); store encrypted, server side only, never logged):
   - **API key (recommended):** `X-Awal-Api-Key: awk_...` with scopes `templates:read`, `messages:send`, `accounts:read`.
   - **HMAC signing key:** `X-Client-ID`, `X-Domain`, `X-Timestamp` (unix seconds), `X-Awal-Signature-256` = hex(`HMAC_SHA256("{domain}|{clientId}|{timestamp}", secret)`). Full access; revoking it stops everything built on it.
 - Limits: 120 reads and 300 sends per minute per workspace (over = 429).

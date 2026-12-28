@@ -200,7 +200,7 @@ def verify_webhook(secret, timestamp, raw_body, header, max_age_seconds=300):
 
 class AwalChatClient:
     """AwalChat developer API client: api_key (recommended) or domain + client_id + hmac_secret
-    (AwalChat > Settings > Integrations > API & webhooks; server side only). JSON requests; for the invoice PDF
+    (AwalChat > Settings > Data & developers > API keys; server side only). JSON requests; for the invoice PDF
     upload (multipart) use your HTTP library (e.g. requests) with the same headers()."""
 
     def __init__(self, api_key=None, domain=None, client_id=None, hmac_secret=None,

@@ -18,7 +18,7 @@ Here **the template, the sending number and the variable mapping live in AwalCha
 
 ## 2. Contract
 - Base URL `https://api.awalchat.com/api/developer`.
-- **Authentication — both accepted** (AwalChat > Settings > Integrations > API & webhooks): API key `X-Awal-Api-Key: awk_...` with scope `invoices:send`, or the HMAC signing key (`X-Client-ID`, `X-Domain`, `X-Timestamp`, `X-Awal-Signature-256` = hex(`HMAC_SHA256("{domain}|{clientId}|{timestamp}", secret)`)).
+- **Authentication — both accepted** (AwalChat > Settings > Data & developers > API keys (New key > Connect my system through the API)): API key `X-Awal-Api-Key: awk_...` with scope `invoices:send`, or the HMAC signing key (`X-Client-ID`, `X-Domain`, `X-Timestamp`, `X-Awal-Signature-256` = hex(`HMAC_SHA256("{domain}|{clientId}|{timestamp}", secret)`)).
 - **Send:** `POST /invoice-message`, multipart/form-data, every field a string:
 
 | Field | Meaning |

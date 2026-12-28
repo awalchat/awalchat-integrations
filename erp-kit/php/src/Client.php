@@ -10,7 +10,7 @@ namespace AwalChat\ErpKit;
  *   $client = new Client(['api_key' => getenv('AWALCHAT_API_KEY')]);                       // recommended
  *   $client = new Client(['domain' => …, 'client_id' => …, 'hmac_secret' => …]);            // workspace HMAC key
  *
- * Keys come from AwalChat > Settings > Integrations > API & webhooks. Keep them on the server, never in code.
+ * Keys come from AwalChat > Settings > Data & developers > API keys. Keep them on the server, never in code.
  */
 final class Client
 {

@@ -169,7 +169,7 @@ export function verifyWebhook(secret, timestamp, rawBody, header, maxAgeSeconds 
 
 /**
  * AwalChat developer API client. Options: { apiKey } (recommended) or { domain, clientId, hmacSecret };
- * values from AwalChat > Settings > Integrations > API & webhooks — server side only.
+ * values from AwalChat > Settings > Data & developers > API keys — server side only.
  */
 export class AwalChatClient {
   constructor({ baseUrl = 'https://api.awalchat.com/api/developer', apiKey, domain, clientId, hmacSecret, attempts = 3 } = {}) {

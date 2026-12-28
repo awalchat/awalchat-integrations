@@ -72,7 +72,7 @@ Dim result2 = sender.Send("employee_notice", noticeId, Nothing, "employee") ' م
    - مفتاح API (`awk_…`) بصلاحيات `templates:read` و`messages:send` و`accounts:read`،
    - أو مفتاح التوقيع HMAC.
 
-   كلاهما من أول شات: الإعدادات ← التكاملات ← API والويب هوك. والمفاتيح تُحفظ مشفّرة (DPAPI).
+   كلاهما من أول شات: الإعدادات ← البيانات والمطورين ← مفاتيح الربط. والمفاتيح تُحفظ مشفّرة (DPAPI).
 
 ## الطريقة الثانية: الفواتير
 إن كان الإعداد داخل أول شات (الإعدادات ← التكاملات ← ERP والفواتير)، أنشئ فيه إعدادًا لكل عملية، واحفظ `integration_uuid` كل إعداد في جدول `AwalChatInvoiceRoutes`، ثم:

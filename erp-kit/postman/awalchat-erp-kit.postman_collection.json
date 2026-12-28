@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "AwalChat — ERP template kit",
-    "description": "Send WhatsApp templates from any ERP through AwalChat.\n\n1. Environment: base_url, auth_mode (api_key or hmac) and its values from Settings > Integrations > API & webhooks.\n   api_key needs scopes templates:read, messages:send, accounts:read (method 1) or invoices:send (method 2).\n2. Run 00 · Connection (saves phone_number_id) and set recipient_phone to a number you own.\n3. Method 1: 01 fetches templates with their account and numbers; 02 has one request per template type.\n4. Method 2: create one ERP & invoices setting per operation in AwalChat and put each integration_uuid in the environment.\n\nWebhooks: message.status_changed (sent|delivered|read|failed) and invoice.failed, signed with X-Awal-Webhook-Signature: v1=HMAC_SHA256(secret, timestamp + '.' + rawBody).\n\nDocs: https://docs.awalchat.com/ar/docs/api/erp-kit",
+    "description": "Send WhatsApp templates from any ERP through AwalChat.\n\n1. Environment: base_url, auth_mode (api_key or hmac) and its values from Settings > Data & developers > API keys.\n   api_key needs scopes templates:read, messages:send, accounts:read (method 1) or invoices:send (method 2).\n2. Run 00 · Connection (saves phone_number_id) and set recipient_phone to a number you own.\n3. Method 1: 01 fetches templates with their account and numbers; 02 has one request per template type.\n4. Method 2: create one ERP & invoices setting per operation in AwalChat and put each integration_uuid in the environment.\n\nWebhooks: message.status_changed (sent|delivered|read|failed) and invoice.failed, signed with X-Awal-Webhook-Signature: v1=HMAC_SHA256(secret, timestamp + '.' + rawBody).\n\nDocs: https://docs.awalchat.com/ar/docs/api/erp-kit",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "event": [
@@ -11,7 +11,7 @@
         "type": "text/javascript",
         "exec": [
           "// AwalChat ERP kit: authenticates every developer API v1/v2 request with auth_mode = api_key or hmac.",
-          "// api_key: X-Awal-Api-Key (awk_...) from Settings > Integrations > API & webhooks > API keys.",
+          "// api_key: X-Awal-Api-Key (awk_...) from Settings > Data & developers > API keys.",
           "// hmac   : the workspace signing key (domain, client_id, hmac_secret) from the same page.",
           "// The 'Alternative — send inside a conversation' folder signs with signing v2 in its own folder script.",
           "const url = pm.variables.replaceIn(pm.request.url.toString());",

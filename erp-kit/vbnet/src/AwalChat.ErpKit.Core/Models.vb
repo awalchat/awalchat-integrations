@@ -4,7 +4,7 @@ Imports System.Linq
 Namespace AwalChat.ErpKit
 
     Public Enum AuthMode
-        ''' <summary>X-Awal-Api-Key: awk_... (Settings > Integrations > API &amp; webhooks > API keys). Recommended.</summary>
+        ''' <summary>X-Awal-Api-Key: awk_... (Settings > Data &amp; developers > API keys). Recommended.</summary>
         ApiKey = 0
         ''' <summary>Workspace HMAC key: X-Client-ID, X-Domain, X-Timestamp, X-Awal-Signature-256.</summary>
         Hmac = 1

@@ -9,7 +9,7 @@ Email **developer@awalchat.com** with the details and steps to reproduce. We ans
 
 - Never commit an API key (`awk_…`), an HMAC signing secret, an integration secret (`esk_…`) or a webhook secret.
   These examples read them from environment variables or encrypted storage only.
-- A key that was exposed must be revoked at once in AwalChat › Settings › Integrations › API & webhooks.
+- A key that was exposed must be revoked at once in AwalChat › Settings › Data & developers › API keys.
 - Keys belong on your server. Never call the AwalChat developer API from a browser or a mobile app.
 
 ---
@@ -17,4 +17,4 @@ Email **developer@awalchat.com** with the details and steps to reproduce. We ans
 ## الأمان
 
 لا تفتح Issue عامًا لثغرة أمنية. راسل **developer@awalchat.com** بالتفاصيل وخطوات إعادة المشكلة.
-ولا ترفع أي مفتاح أو سرّ إلى المستودع أبدًا. والمفتاح الذي انكشف يُلغى فورًا من أول شات: الإعدادات ← التكاملات ← API والويب هوك.
+ولا ترفع أي مفتاح أو سرّ إلى المستودع أبدًا. والمفتاح الذي انكشف يُلغى فورًا من أول شات: الإعدادات ← البيانات والمطورين ← مفاتيح الربط.

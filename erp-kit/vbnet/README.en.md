@@ -38,7 +38,7 @@ Dim result2 = sender.Send("employee_notice", noticeId, Nothing, "employee")
 
 ## Run
 
-1. Run `sql/awalchat_erpkit.sql`. 2. In `App.config`: the `Erp` connection string and one `document:<operation>` query per operation (column aliases = ready field keys). 3. Build with `AwalChat.ErpKit.sln` or `build.cmd`. 4. "Connection" screen: an `awk_…` API key (scopes `templates:read`, `messages:send`, `accounts:read`) or the HMAC signing key, from AwalChat > Settings > Integrations > API & webhooks (stored encrypted with DPAPI).
+1. Run `sql/awalchat_erpkit.sql`. 2. In `App.config`: the `Erp` connection string and one `document:<operation>` query per operation (column aliases = ready field keys). 3. Build with `AwalChat.ErpKit.sln` or `build.cmd`. 4. "Connection" screen: an `awk_…` API key (scopes `templates:read`, `messages:send`, `accounts:read`) or the HMAC signing key, from AwalChat > Settings > Data & developers > API keys (stored encrypted with DPAPI).
 
 ## Method 2: invoices
 With the setting inside AwalChat (Settings > Integrations > ERP & invoices), keep each operation's `integration_uuid` in `AwalChatInvoiceRoutes` and call `InvoiceSender.Send(...)`. Fixed fields only; custom fields need method 1.

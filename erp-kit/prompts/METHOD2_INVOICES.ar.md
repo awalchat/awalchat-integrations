@@ -32,7 +32,7 @@
 
 ## 2. العقد
 - **الرابط:** `https://api.awalchat.com/api/developer`.
-- **المصادقة:** طريقتان مقبولتان، والقيم من أول شات ← الإعدادات ← التكاملات ← API والويب هوك:
+- **المصادقة:** طريقتان مقبولتان، والقيم من أول شات ← الإعدادات ← البيانات والمطورين ← مفاتيح الربط (مفتاح جديد ← ربط نظامي عبر الـ API):
   - مفتاح API: `X-Awal-Api-Key: awk_...` بصلاحية `invoices:send`.
   - مفتاح التوقيع HMAC: `X-Client-ID`، `X-Domain`، `X-Timestamp`، `X-Awal-Signature-256` = hex(`HMAC_SHA256("{domain}|{clientId}|{timestamp}", secret)`).
 - **الإرسال:** `POST /invoice-message` بصيغة multipart/form-data. كل الحقول نصوص:
