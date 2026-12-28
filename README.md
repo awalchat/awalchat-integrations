@@ -24,8 +24,8 @@ Send WhatsApp templates when something happens in your system: a sales invoice, 
 | [`erp-kit/prompts/`](erp-kit/prompts) | Instructions to give an AI coding assistant so it builds the integration in your stack (Arabic + English) | — |
 | [`erp-kit/vbnet/`](erp-kit/vbnet) | Complete .NET Framework 4.8 sample: WinForms setting screens, custom fields, send log, SQL Server tables | `build.cmd` |
 | [`erp-kit/php/`](erp-kit/php) | PHP 8.1+, no Composer package | `php tests/run.php` |
-| [`erp-kit/node/`](erp-kit/node) | Node.js 18+, no dependency | `node --test` |
-| [`erp-kit/python/`](erp-kit/python) | Python 3.9+, standard library (fits Odoo) | `python -m unittest` |
+| [`erp-kit/node/`](erp-kit/node) | Node.js 18+, no dependency | `npm test` |
+| [`erp-kit/python/`](erp-kit/python) | Python 3.10+, standard library (fits Odoo) | `python -m unittest` |
 
 Every language builds the 15 template types and must produce exactly the `expected_request` of `template-types.json` — CI runs it on every change.
 

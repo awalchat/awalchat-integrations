@@ -1,4 +1,4 @@
-// Read-only check against a real AwalChat (sends nothing). Values from the environment, never the command line:
+// Read-only check (npm run live) against a real AwalChat (sends nothing). Values from the environment, never the command line:
 // AWALCHAT_BASE_URL, and AWALCHAT_API_KEY or AWALCHAT_DOMAIN + AWALCHAT_CLIENT_ID + AWALCHAT_HMAC_SECRET.
 import { AwalChatClient } from '../src/index.js'
 

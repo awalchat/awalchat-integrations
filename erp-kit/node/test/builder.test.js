@@ -1,4 +1,4 @@
-// Offline tests: node --test   (no network). Live read-only check: node test/live.js
+// Offline tests: npm test (no network). Live read-only check: npm run live (scripts/live.js)
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'

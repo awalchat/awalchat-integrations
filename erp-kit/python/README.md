@@ -1,6 +1,6 @@
 # Python — AwalChat ERP kit
 
-Python 3.9+, standard library only (fits Odoo modules and scripts).
+Python 3.10+, standard library only (fits Odoo modules and scripts).
 
 | | |
 |---|---|

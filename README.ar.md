@@ -25,8 +25,8 @@
 | [`erp-kit/prompts/`](erp-kit/prompts) | تعليمات تعطيها لمساعد الذكاء الاصطناعي ليبني الربط في نظامك (عربي وإنجليزي) | — |
 | [`erp-kit/vbnet/`](erp-kit/vbnet) | نموذج كامل بـ .NET Framework 4.8: شاشات الإعداد، والحقول المخصصة، والسجل، وجداول SQL Server | `build.cmd` |
 | [`erp-kit/php/`](erp-kit/php) | PHP 8.1+ بلا Composer | `php tests/run.php` |
-| [`erp-kit/node/`](erp-kit/node) | Node.js 18+ بلا مكتبات | `node --test` |
-| [`erp-kit/python/`](erp-kit/python) | Python 3.9+ بالمكتبة القياسية (مناسب لـ Odoo) | `python -m unittest` |
+| [`erp-kit/node/`](erp-kit/node) | Node.js 18+ بلا مكتبات | `npm test` |
+| [`erp-kit/python/`](erp-kit/python) | Python 3.10+ بالمكتبة القياسية (مناسب لـ Odoo) | `python -m unittest` |
 
 كل لغة تبني الأنواع الـ 15، ويجب أن تُخرج `expected_request` نفسه حرفيًا. ويشغّل GitHub Actions هذا الفحص مع كل تعديل.
 

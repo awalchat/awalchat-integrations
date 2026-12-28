@@ -1,4 +1,4 @@
-"""AwalChat ERP kit — Python 3.9+, standard library only.
+"""AwalChat ERP kit — Python 3.10+, standard library only.
 
 Same rules as the VB.NET / PHP / Node.js samples and the AI prompts; verified against ../examples/template-types.json.
 """

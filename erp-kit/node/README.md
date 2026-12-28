@@ -6,7 +6,7 @@ Node.js 18+ (built-in `fetch` and `crypto`), no dependency.
 |---|---|
 | `src/index.js` | `AwalChatClient` (API key or HMAC, retries with the same `uuid`), `buildTemplateRequest` (every template type → `variables` object), `resolveSetting` (branch → general → none), `resolveValue` / `formatValue`, `verifyWebhook` |
 | `test/builder.test.js` | Builds the 15 template types of `../examples/template-types.json` and compares with `expected_request` |
-| `test/live.js` | Read-only check against AwalChat (sends nothing) |
+| `scripts/live.js` | Read-only check against AwalChat (sends nothing) |
 
 ```bash
 npm test          # offline tests
