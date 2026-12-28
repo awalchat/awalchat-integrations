@@ -1,0 +1,14 @@
+{
+  "name": "@awalchat/erp-kit-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AwalChat ERP kit — send WhatsApp templates from an ERP (Node.js example, no dependencies)",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test",
+    "live": "node test/live.js"
+  },
+  "license": "MIT"
+}

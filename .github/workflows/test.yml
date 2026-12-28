@@ -1,0 +1,50 @@
+name: tests
+
+# Every language builds the 15 template types of erp-kit/examples/template-types.json
+# and must produce exactly their expected_request. Offline only: no secrets, no network calls to AwalChat.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  php:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: curl
+      - run: php erp-kit/php/tests/run.php
+
+  node:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test
+        working-directory: erp-kit/node
+
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+        working-directory: erp-kit/python
+
+  vbnet:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build with the .NET Framework VB compiler and run the tests
+        shell: cmd
+        run: call erp-kit\vbnet\build.cmd

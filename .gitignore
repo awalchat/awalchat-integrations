@@ -1,0 +1,19 @@
+# build output
+bin/
+obj/
+*.user
+.vs/
+
+# dependencies
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+.venv/
+
+# local secrets — never commit
+.env
+.env.*
+*.env
+*.pem
+*.key
